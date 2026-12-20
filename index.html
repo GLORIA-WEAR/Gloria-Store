@@ -1,1 +1,316 @@
-<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>GLORIA | Wear Your Glory</title><style>* { box-sizing: border-box;}body { margin: 0; background: #eee5d2; color: #211d19; font-family: Arial, sans-serif;}header { text-align: center; padding: 35px 15px;}h1 { font-family: Georgia, serif; font-size: 48px; letter-spacing: 5px; margin: 0;}.tagline { color: #a34b2c; font-family: Georgia, serif; font-style: italic; letter-spacing: 3px; font-size: 15px; margin-top: 8px;}.hero { text-align: center; padding: 65px 20px 85px; background: #f8f3e9;}.hero h2 { font-family: Georgia, serif; font-size: 43px; line-height: 1.1; margin: 15px 0;}.hero p { color: #776e62; font-size: 14px; line-height: 1.7;}button { background: #211d19; color: #eee5d2; border: none; padding: 16px 30px; margin-top: 20px; letter-spacing: 2px;}#shop { text-align: center; padding: 55px 15px;}#shop h2 { font-family: Georgia, serif; font-size: 30px;}</style></head><body><header><h1>GLORIA</h1><div class="tagline">WEAR YOUR GLORY</div></header><section class="hero"><p>GLORIA ORIGINAL COLLECTION</p><h2>TIMELESS<br>STREETWEAR.</h2><p>Discover the GLORIA collection.<br>Style that speaks for itself.</p><a href="#shop"><button>SHOP NOW →</button></a></section><section id="shop"><p>GLORIA ORIGINALS</p><h2>NEW COLLECTION</h2><p>COMING SOON</p></section></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GLORIA | Wear Your Glory</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #08090b;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: .25;
+  z-index: -1;
+}
+
+body::before {
+  background: #a17b42;
+  top: 100px;
+  left: -130px;
+}
+
+body::after {
+  background: #515967;
+  bottom: 30px;
+  right: -140px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 22px;
+  border-bottom: 1px solid rgba(255,255,255,.09);
+}
+
+.logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  letter-spacing: 5px;
+  font-weight: 600;
+}
+
+.menu {
+  color: #d9c39a;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.hero {
+  padding: 90px 22px 65px;
+  text-align: center;
+}
+
+.eyebrow {
+  color: #c6a76d;
+  font-size: 10px;
+  letter-spacing: 4px;
+  margin-bottom: 24px;
+}
+
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(48px, 13vw, 75px);
+  line-height: .95;
+  font-weight: 500;
+  letter-spacing: 2px;
+}
+
+.hero h1 span {
+  color: #d3b77e;
+}
+
+.hero p {
+  color: #aaa9a7;
+  font-size: 12px;
+  letter-spacing: 2px;
+  line-height: 2;
+  margin-top: 24px;
+}
+
+.glass {
+  background: linear-gradient(
+    135deg,
+    rgba(255,255,255,.11),
+    rgba(255,255,255,.025)
+  );
+  border: 1px solid rgba(255,255,255,.17);
+  box-shadow:
+    0 15px 45px rgba(0,0,0,.35),
+    inset 0 1px 1px rgba(255,255,255,.12);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+}
+
+.collection {
+  margin: 10px 18px 35px;
+  padding: 42px 22px;
+  border-radius: 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.collection::before {
+  content: "";
+  position: absolute;
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  border: 1px solid rgba(211,183,126,.18);
+  top: -90px;
+  right: -60px;
+}
+
+.collection .small {
+  color: #d3b77e;
+  font-size: 10px;
+  letter-spacing: 4px;
+}
+
+.collection h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 42px;
+  font-weight: 500;
+  margin: 18px 0;
+}
+
+.collection p {
+  color: #aaa9a7;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 27px;
+  padding: 14px 27px;
+  border: 1px solid #c6a76d;
+  border-radius: 3px;
+  color: #e4d0a7;
+  text-decoration: none;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.section {
+  padding: 35px 22px;
+  text-align: center;
+}
+
+.section h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 36px;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.section p {
+  color: #a7a7a7;
+  font-size: 12px;
+  line-height: 2;
+}
+
+.values {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 20px 18px 45px;
+}
+
+.value {
+  border-radius: 13px;
+  padding: 22px 12px;
+  text-align: center;
+}
+
+.value h3 {
+  color: #d3b77e;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.value p {
+  color: #999;
+  font-size: 10px;
+  margin-top: 9px;
+}
+
+footer {
+  border-top: 1px solid rgba(255,255,255,.1);
+  text-align: center;
+  padding: 35px 15px;
+}
+
+footer h2 {
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 5px;
+  font-size: 27px;
+}
+
+footer p {
+  color: #bda475;
+  font-size: 9px;
+  letter-spacing: 3px;
+  margin-top: 12px;
+}
+
+footer small {
+  display: block;
+  color: #777;
+  margin-top: 25px;
+  font-size: 9px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">GLORIA</div>
+  <div class="menu">EST. GLORIA</div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="eyebrow">A NEW ERA OF STREETWEAR</div>
+
+  <h1>WEAR YOUR<br><span>GLORY.</span></h1>
+
+  <p>
+    CONFIDENCE IN EVERY THREAD.<br>
+    IDENTITY IN EVERY DETAIL.
+  </p>
+</section>
+
+<section class="collection glass">
+  <div class="small">THE FIRST COLLECTION</div>
+
+  <h2>Something<br>Exceptional.</h2>
+
+  <p>
+    A new expression of style is coming.<br>
+    Stay tuned for the GLORIA experience.
+  </p>
+
+  <a href="#about" class="button">DISCOVER GLORIA</a>
+</section>
+
+<section class="section" id="about">
+  <div class="eyebrow">OUR IDENTITY</div>
+
+  <h2>More Than Clothing.</h2>
+
+  <p>
+    GLORIA is about confidence, individuality
+    and the freedom to express who you are.
+    Every detail matters. Every style tells a story.
+  </p>
+</section>
+
+<div class="values">
+  <div class="value glass">
+    <h3>QUALITY</h3>
+    <p>Made with attention to detail.</p>
+  </div>
+
+  <div class="value glass">
+    <h3>IDENTITY</h3>
+    <p>Style that speaks for you.</p>
+  </div>
+
+  <div class="value glass">
+    <h3>COMFORT</h3>
+    <p>Everyday confidence.</p>
+  </div>
+
+  <div class="value glass">
+    <h3>GLORIA</h3>
+    <p>Wear your own story.</p>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <h2>GLORIA</h2>
+  <p>WEAR YOUR GLORY</p>
+  <small>© 2026 GLORIA. ALL RIGHTS RESERVED.</small>
+</footer>
+
+</body>
+</html>
